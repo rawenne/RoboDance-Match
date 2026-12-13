@@ -1,0 +1,6 @@
+# RoboDance Match - Python dependencies
+# Tested with: Python 3.14, pygame-ce 2.5.8, opencv-python 5.1, mediapipe 1.2.3, numpy 2.5
+pygame-ce>=2.4
+opencv-python>=4.8
+mediapipe>=0.10.14
+numpy>=1.24
